@@ -1,0 +1,46 @@
+# Compiled output
+dist
+tsc-out
+out
+build
+
+# Node modules
+node_modules
+npm-debug.log
+yarn-error.log
+
+# SQLite Database Files
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Testing
+coverage
+.nyc_output
+
+# Environment variables
+.env
+.env.test
+.env.production
+.env.local
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# NestJS
+.nest/
+
+# Monorepo specifically
+apps/*/dist
+apps/*/node_modules
+apps/*/coverage
+apps/*/.env
+
+# Temporary files
+scratch/
+*.log

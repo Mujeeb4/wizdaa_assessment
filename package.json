@@ -1,0 +1,18 @@
+{
+  "name": "time-off-microservice",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "start:service": "npm run start --workspace=apps/time-off-service",
+    "start:mock": "npm run start --workspace=apps/hcm-mock",
+    "dev:service": "npm run start:dev --workspace=apps/time-off-service",
+    "dev:mock": "npm run start:dev --workspace=apps/hcm-mock",
+    "test": "npm run test --workspace=apps/time-off-service",
+    "test:cov": "npm run test:cov --workspace=apps/time-off-service",
+    "test:e2e": "npm run test:e2e --workspace=apps/time-off-service",
+    "build": "npm run build --workspace=apps/time-off-service && npm run build --workspace=apps/hcm-mock"
+  }
+}
